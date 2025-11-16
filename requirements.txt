@@ -1,0 +1,11 @@
+crewai
+google-generativeai
+faiss-cpu
+pymupdf
+streamlit
+langchain
+transformers==4.41.2
+sentence-transformers==2.6.1
+python-dotenv
+fitz
+PyMuPDF==1.24.9
